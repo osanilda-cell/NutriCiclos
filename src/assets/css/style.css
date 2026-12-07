@@ -572,7 +572,8 @@ button { font: inherit; color: inherit; }
 .portrait { position: relative; aspect-ratio: 4/5; border-radius: var(--radius); overflow: hidden; background: var(--night); isolation: isolate; }
 .portrait__fallback { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(80% 60% at 50% 35%, rgba(212, 148, 112, .35), transparent 70%), var(--night); }
 .portrait__fallback img { width: 58%; height: auto; filter: drop-shadow(0 30px 40px rgba(0, 0, 0, .5)); }
-.portrait__photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+.portrait__photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; z-index: 1; }
+.portrait--photo { aspect-ratio: 2/3; }
 .portrait__badge {
   position: absolute; left: 20px; right: 20px; bottom: 20px; z-index: 2; padding: 18px 22px; border-radius: 18px;
   background: rgba(27, 17, 11, .55); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); color: #fff;

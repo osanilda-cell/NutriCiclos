@@ -393,6 +393,7 @@ const PERSON = {
   knowsAbout: ["Nutrição na menopausa", "Climatério", "Hipotireoidismo", "Alterações da tireoide", "Fitoterapia", "Plantas medicinais", "Educação alimentar e nutricional", "Segurança alimentar e nutricional"],
   worksFor: { "@id": SITE.url + "/#clinica" },
   url: SITE.url + "/nutricionista/",
+  ...(HAS_PHOTO ? { image: SITE.url + "/assets/img/osana.jpg" } : {}),
 };
 // arco de círculo para textos que acompanham a roda (ângulos em graus, 0 = direita)
 const arc = (cx, cy, rad, a0, a1, sweep) => {
@@ -910,9 +911,9 @@ ${pageHero({ eyebrow: "A Nutricionista", title: "Seja muito bem-vinda. Eu sou a 
 <section class="section" aria-labelledby="trajetoria">
   <div class="container split">
     <div class="split__sticky" data-reveal>
-      <figure class="portrait" style="margin:0">
+      <figure class="portrait${HAS_PHOTO ? " portrait--photo" : ""}" style="margin:0">
         <div class="portrait__fallback"><img src="${r}assets/img/emblem-3d.webp" alt="" width="520" height="630" loading="lazy"></div>
-        ${HAS_PHOTO ? `<img class="portrait__photo" src="${r}assets/img/osana.jpg" alt="Osana Melo, nutricionista da NutriCiclos" loading="lazy">` : ""}
+        ${HAS_PHOTO ? `<img class="portrait__photo" src="${r}assets/img/osana.jpg" alt="Osana Melo, nutricionista da NutriCiclos, de jaleco branco, sentada e sorrindo" width="1024" height="1536" loading="lazy">` : ""}
         <figcaption class="portrait__badge"><div><strong>${SITE.nutri}</strong><span>Nutricionista</span></div><em>${SITE.crn}</em></figcaption>
       </figure>
     </div>
