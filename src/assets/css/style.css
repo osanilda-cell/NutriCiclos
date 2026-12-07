@@ -577,11 +577,16 @@ button { font: inherit; color: inherit; }
 .portrait__badge {
   position: absolute; left: 20px; right: 20px; bottom: 20px; z-index: 2; padding: 18px 22px; border-radius: 18px;
   background: rgba(27, 17, 11, .55); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); color: #fff;
-  display: flex; justify-content: space-between; align-items: center; gap: 12px; border: 1px solid rgba(255, 255, 255, .12);
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; border: 1px solid rgba(255, 255, 255, .12);
 }
-.portrait__badge strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 22px; }
+.portrait__badge strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 22px; white-space: nowrap; }
 .portrait__badge span { font-size: 13px; color: rgba(255, 255, 255, .72); }
 .portrait__badge em { font-style: normal; font-size: 12px; font-weight: 700; letter-spacing: .14em; padding: 8px 12px; border-radius: 999px; background: rgba(212, 148, 112, .22); color: #f7d7c3; white-space: nowrap; }
+@media (max-width: 420px) {
+  .portrait__badge { left: 14px; right: 14px; bottom: 14px; padding: 14px 16px; gap: 8px; }
+  .portrait__badge strong { font-size: 20px; }
+  .portrait__badge em { font-size: 11px; letter-spacing: .1em; padding: 7px 10px; }
+}
 
 .pullquote { position: relative; padding: clamp(80px, 14vh, 150px) 0; background: radial-gradient(50% 90% at 90% 20%, rgba(212, 148, 112, .2), transparent 70%), linear-gradient(135deg, #fffcf8, #f6ece0); color: var(--ink); overflow: hidden; }
 .pullquote blockquote p em { color: var(--copper); }
